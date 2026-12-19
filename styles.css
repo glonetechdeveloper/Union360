@@ -253,7 +253,7 @@ a {
 }
 
 /* ==========================================================================
-   Floating Five-Video Gallery (No box border, no blue background)
+   Floating Six-Video Gallery (2x3 symmetric grid, no borders or blue box)
    ========================================================================== */
 
 .gallery {
@@ -274,10 +274,6 @@ a {
 .video-card.is-visible {
   opacity: 1;
   transform: translateY(0) scale(1);
-}
-
-.video-card--featured {
-  grid-column: 1 / -1;
 }
 
 .video-frame {

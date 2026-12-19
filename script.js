@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Glonetech Solutions | Samples of Motion Animation
-   Add your 5 video files inside assets/videos/ and update `src` below.
+   Glonetech Solutions | Selected Motion Animation Works
+   Add your 6 video files inside assets/videos/ and update `src` below.
    ========================================================================== */
 
 const VIDEOS = [
@@ -12,12 +12,12 @@ const VIDEOS = [
   {
     number: "02",
     title: "New Age",
-    src: "./assets/videos/POWER BANK ANIMATION.mp4"
+    src: "./assets/videos/5850697088760816260.mp4"
   },
   {
     number: "03",
     title: "Fruitylife",
-    src: "./assets/videos/FRUITY.mp4"
+    src: ""
   },
   {
     number: "04",
@@ -26,8 +26,13 @@ const VIDEOS = [
   },
   {
     number: "05",
-    title: "Motion Sample 05",
-    src: ""
+    title: "Fruity life",
+    src: "./assets/videos/FRUITY.mp4"
+  },
+  {
+    number: "06",
+    title: "New Age",
+    src: "./assets/videos/POWER BANK ANIMATION.mp4"
   }
 ];
 
@@ -417,7 +422,7 @@ function renderGallery() {
   VIDEOS.forEach((video, index) => {
     const hasSrc = Boolean(video.src && video.src.trim());
     const card = document.createElement("article");
-    card.className = `video-card${index === 0 ? " video-card--featured" : ""}`;
+    card.className = "video-card";
     card.setAttribute("data-reveal", "");
 
     const frame = document.createElement("div");

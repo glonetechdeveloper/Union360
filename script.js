@@ -11,7 +11,7 @@ const VIDEOS = [
   },
   {
     number: "02",
-    title: "New Age Mobile Concepts Limited",
+    title: "Ricavi",
     src: "./assets/videos/5850697088760816260.mp4"
   },
   {

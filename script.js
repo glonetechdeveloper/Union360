@@ -1,6 +1,6 @@
 /* ==========================================================================
    Glonetech Solutions | Selected Motion Animation Works
-   Add your 6 video files inside assets/videos/ and update `src` below.
+   Add your 5 video files inside assets/videos/ and update `src` below.
    ========================================================================== */
 
 const VIDEOS = [
@@ -11,27 +11,22 @@ const VIDEOS = [
   },
   {
     number: "02",
-    title: "New Age",
+    title: "New Age Mobile Concepts Limited",
     src: "./assets/videos/5850697088760816260.mp4"
   },
   {
     number: "03",
-    title: "Fruitylife",
-    src: ""
+    title: "VISA",
+    src: "./assets/videos/VISA SPEC AD.mp4"
   },
   {
     number: "04",
-    title: "Motion Sample 04",
-    src: ""
-  },
-  {
-    number: "05",
-    title: "Fruity life",
+    title: "FruityLife",
     src: "./assets/videos/FRUITY.mp4"
   },
   {
-    number: "06",
-    title: "New Age",
+    number: "05",
+    title: "New Age Mobile Concepts Limited",
     src: "./assets/videos/POWER BANK ANIMATION.mp4"
   }
 ];
